@@ -2,7 +2,7 @@
 
 لعبة عربية للأصدقاء، من لاعبين إلى ثمانية: قلوب ومسدسات ومواد، وآخر من يبقى يفوز. هنا تطبيق أندرويد فقط.
 
-## [تنزيل التطبيق](https://github.com/yamn06454-glitch/pistol-heart-app/releases/latest/download/pistol-heart.apk)
+## [تنزيل التطبيق](https://github.com/yamn06454-glitch/pistol-heart-app/raw/main/pistol-heart.apk)
 
 1. نزّل `pistol-heart.apk` على هاتفك (أندرويد 5 أو أحدث).
 2. افتح الملف. إذا سألك الهاتف، اسمح بتثبيت التطبيقات من هذا المصدر.
